@@ -1,0 +1,5 @@
+1.boil water
+2.add tea and boil for 5 mins
+3.add sugar in cup
+4.Filter the tea in cup
+5.serve
